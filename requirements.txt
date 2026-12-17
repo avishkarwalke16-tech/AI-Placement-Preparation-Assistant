@@ -1,0 +1,12 @@
+# LangChain
+langchain-core>=1.0,<2.0
+langchain-openrouter==0.2.8
+
+# Structured output and validation
+pydantic==2.12.3
+
+# Frontend
+streamlit==1.50.0
+
+# Environment variables
+python-dotenv==1.1.1
